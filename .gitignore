@@ -1,0 +1,16 @@
+Python
+pycache/
+*.pyc
+
+Virtual Environment
+venv/
+.venv/
+
+Database file
+plates.db
+
+Test video file (optional, but good practice for large files)
+test_video.mp4
+
+VS Code specific
+.vscode/
